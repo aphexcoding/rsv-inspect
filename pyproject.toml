@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rsv-inspect"
+version = "0.1.0"
+description = "Check Sony .RSV files (interrupted recordings) and MP4/MOV files. Read-only, offline, standard library only."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["sony", "rsv", "xavc", "mp4", "moov", "video", "camera"]
+
+[project.scripts]
+rsv-inspect = "rsv_inspect:main"
+
+[tool.setuptools]
+py-modules = ["rsv_inspect"]
