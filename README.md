@@ -1,4 +1,13 @@
-# rsv-inspect
+<h1>
+  <a href="https://aphexcoding.tech/en/products/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/aphexcoding/.github/main/assets/rsv-inspect-dark.png">
+      <img src="https://raw.githubusercontent.com/aphexcoding/.github/main/assets/rsv-inspect-light.png" alt="rsv-inspect by Aphex Coding. See what is inside a Sony .RSV file, and what is missing. Read-only, offline, one Python file." width="100%">
+    </picture>
+  </a>
+</h1>
+
+[Install](#install) | [Usage](#usage) | [Example output](#example-output) | [Limitations](#limitations) | [All Aphex Coding programs](https://aphexcoding.tech/en/products/)
 
 A small command-line checker for Sony `.RSV` files: the temporary files a Sony camera leaves on the card when a
 recording is interrupted (battery pulled, camera switched off, card removed). It also checks ordinary MP4/MOV files.
